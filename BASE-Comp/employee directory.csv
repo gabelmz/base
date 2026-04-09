@@ -1,0 +1,30 @@
+Employee Name,Status,Departure Reason,Team,Department,Title,Repots To,Location,Start Date,End Date,Email
+Alice Ceriola,Active,,L,Leadership,"Global Team Lead, Catalog",Gabriel Maher,GL,11-26-2023,,alice.ceriola@gmail.com
+Bea Pamintuan,Inactive,Involuntary,R,Listings,Listing Specialist I,Rick Benosa,GL,01-27-2025,07-29-2025,bea@hiremango.com
+Camila Calvillo,Active,,C,Case,Case Specialist I,Carlos Montes De Oca III,IH,07-08-2024,,camila@luminize.com
+Carlos Montes De Oca III,Active,,L,Leadership,"Team Lead, Catalog",Gabriel Maher,IH,03-04-2024,,carlos@luminize.com
+Colin Mowers,Inactive,Voluntary,G,Case,Case Specialist I,Gabriel Maher,IH,03-20-2024,06-10-2024,
+Gabe Maher,Active,,L,Leadership,"Manager, Catalog",Bennett Commendul,IH,07-24-2023,,gabe@luminize.com
+Gerrick Salas,Inactive,Involuntary,A,Case,Case Specialist I,Alice Ceriola,GL,06-12-2025,7-31-2025,gerrick@hiremango.com
+Isabella Malek,Inactive,Involuntary,G,Case,Case Specialist I,Gabriel Maher,IH,08-27-2024,11-18-2024,
+Jill Gabisan,Active,,A,Case,Case Specialist I,Alice Ceriola,GL,06-12-2025,,jeliza@hiremango.com
+Jovi Verde,Inactive,Voluntary,G,Case,Case Specialist II,Gabriel Maher,GL,09-23-2024,08-04-2025,jhaiverde@gmail.com
+Liza B,Inactive,Involuntary,G,Case,Case Specialist I,Gabriel Maher,GL,09-23-2024,05-07-2025,liza@hiremango.com
+Rodrigo Abitia,Active,,G,Listings,Senior Listing Specialist,Gabriel Maher,IH,07-17-2023,,rodrigo@luminize.com
+Roy Abuyog,Active,,C,Case,Case Specialist II,Carlos Montes De Oca III,GL,01-27-2025,,roy@hiremango.com
+Sarah Ismah,Inactive,Involuntary,G,Case,Case Specialist I,Gabriel Maher,GL,08-23-2024,12-11-2024,
+Sheila Mapili,Active,,G,Listings,Listing Specialist I,Gabriel Maher,GL,09-23-2024,,sheila@hiremango.com
+Zamantha Acla,Active,,C,Listings,Listing Specialist I,Carlos Montes De Oca III,GL,10-21-2024,,zamantha@hiremango.com
+Lawrence Angeles,Active,,A,Listings,Listing Specialist I,Alice Ceriola,GL,06-23-2025,,lawrence@hiremango.com
+Stewart Suarez,Inactive,,G,Case,Case Specialist I,Gabriel Maher,GL,06-23-2025,11-06-2025,stewarts@codev.com
+Rick Benosa,Inactive,Involuntary,L,Leadership,"Global Team Lead, Catalog",Gabriel Maher,GL,06-23-2025,09-01-2025,rickb@codev.com
+Kristine Saniel,Active,,G,Case,Case Specialist I,Gabriel Maher,GL,06-30-2025,x,kristine@hiremango.com
+Zarrah Manrique,Active,,A,Case,Case Specialist I,Alice Ceriola,GL,06-30-2025,x,zarrah@hiremango.com
+Gelo Mijares,Active,,C,Case,Case Specialist I,Carlos Montes De Oca III,GL,07-07-2025,x,gelo@hiremango.com
+Taylor Braswell,Active,,C,Listings,Listing Specialist I,Carlos Montes De Oca III,IH,08-11-2025,,taylor.b@luminize.com
+Blinky Ngalot,Active,,G,Case,Case Specialist I,Gabriel Maher,GL,08-25-2025,,Blinky@hiremango.com
+Aira Manahan,Active,,C,Case,Case Specialist I,Carlos Montes De Oca III,GL,06-30-2025,,aira@hiremango.com
+Martha Almonte,Active,,A,Case,Case Specialist I,Gabriel Maher,GL,08-25-2025,,martha@hiremango.com
+Cherry Picardal,Active,,G,Case,Case Specialist I,Gabriel Maher,GL,09-08-2025,,cherry@hiremango.com
+Christine Lemus,Active,,G,Case,Case Specialist I,Gabriel Maher,IH,10-07-2025,,christine@luminize.com
+Francis Duran Hernandez,Active,,L,Leadership,"Global Team Lead, Catalog",Gabriel Maher,GL,10-26-2025,,francis@hiremango.com
